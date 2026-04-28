@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="heading">Original Heading</p>
+<button id="btn">Change Text</button>
+
+<script>
+
+
+    let cl={
+        name: "Shivam",
+        course:"MCA",   
+        address:"Deoria",
+        getalldata(){
+            document.write("Hello " + this.name);
+        }
+    };
+
+    cl.getalldata();
+
+    let fun=function() {
+        document.getElementById("heading").innerHTML = "<h1>Heading Changed!</h1>";
+    }
+    document.getElementById("btn").addEventListener("click", fun);
+</script>
+
+</body>
+</html>

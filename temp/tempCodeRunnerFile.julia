@@ -1,0 +1,27 @@
+import numpy as np
+from sklearn.linear_model import LogisticRegression
+
+# Features: [smile_level, eye_openess]
+X = np.array([
+    [9, 8],   # happy
+    [8, 7],   # happy
+    [2, 3],   # sad
+    [1, 2],   # sad
+    [7, 9],   # happy
+    [3, 2]    # sad
+])
+
+# Labels: 1 = Happy, 0 = Sad
+y = np.array([1, 1, 0, 0, 1, 0])
+
+model = LogisticRegression()
+model.fit(X, y)
+
+# Example: smile=6, eye=7 → ?
+prediction = model.predict([[6, 7]])
+print(prediction)
+
+
+accuracy = model.score(X, y)
+print("Accuracy:", accuracy)
+

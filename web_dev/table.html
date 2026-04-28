@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>table</title>
+        <style>
+            table,td,th {
+                border:1px solid blueviolet;
+                border-collapse: collapse;
+                border-style: dotted;
+                border-color:violet;
+                /* border-radius: 10px; */
+            }
+            table {
+                width: 100%;
+            }
+            td {
+                font-family: copper;
+                /* background-color: antiquewhite; */
+                text-align: center;
+            }
+
+            tr:nth-child(even) {
+                background-color: rgba(54, 54, 158,0.4);
+            }
+            
+            th:nth-child(even), td:nth-child(even) {
+                background-color:rgba(223, 75, 203, 0.4) ;
+            }
+            td:hover {background-color: #D6EEEE;}
+        </style>
+    </head>
+    <body>
+        <br>
+        <table>
+            <tr>
+                <th>name</th>
+                <th>age</th>
+                <th>address</th>
+            </tr>
+            <tr style="height: 100px;">
+                <td>shivam</td>
+                <td>21</td>
+                <td>baitalpur</td>
+            </tr>
+            <tr>
+                <td>abhi</td>
+                <td>25</td>
+                <td>baitalpur</td>
+            </tr>
+            <tr>
+                <td>abhi</td>
+                <td>25</td>
+                <td>baitalpur</td>
+            </tr>
+            <tr>
+                <td>abhi</td>
+                <td>25</td>
+                <td>baitalpur</td>
+            </tr>
+            <tr>
+                <td>abhi</td>
+                <td>25</td>
+                <td>baitalpur</td>
+            </tr>
+        </table>
+        <br>
+        
+        <!-- <table>
+            <colgroup>
+              <col span="2">
+              <col span="3" style="visibility: collapse">
+            </colgroup>
+            <tr>
+              <th>MON</th>
+              <th>TUE</th>
+              <th>WED</th>
+              <th>THU</th>
+            </tr>
+            <tr>
+                <td>ssd</td>
+                <td>ssd</td>
+                <td>ssd</td>
+                
+            </tr>
+        </table> -->
+
+    </body>
+</html>

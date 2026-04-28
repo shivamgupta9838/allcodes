@@ -1,0 +1,138 @@
+Q15.
+
+#include<stdio.h>
+#define LIMIT 5
+void main(){
+    for(int i=1;i<=LIMIT;i++){
+        for(int j=1;j<=LIMIT-i;j++){
+            printf("\t");
+        }
+        for(int k=i;k>0;k--){
+            printf("%d\t",k);
+        }
+        printf("\n");
+    }
+}
+
+q14.
+
+#include<stdio.h>
+#define LIMIT 5
+void main(){
+    for(int i=1;i<=LIMIT;i++){
+        for(int j=1;j<=i;j++){
+            printf("%d\t",j);
+        }
+        printf("\n");
+    }
+}
+
+q5. Highest in three number
+
+#include<stdio.h>
+void main(){
+    int i,j,k;
+    printf("Enter 3 numbers: ");
+    scanf("%d%d%d",&i,&j,&k);
+    if(i==j && j==k)
+        printf("All numbers are equal");
+    else if(i>=j && i>=k)
+        printf("%d is largest number",i);
+    else if(j>=i && j>=k)
+        printf("%d is largest number",j);
+    else if(k>=j && k>=i)
+        printf("%d is largest number",k);
+}
+
+q10. Grading
+
+#include<stdio.h>
+void main(){
+    int sc;
+    printf("Enter percentage of marks: ");
+    scanf("%d",&sc);
+    printf("Grade: ");
+    if(sc<=100 && sc>90)
+        printf("A");
+    else if(sc<=90 && sc>80)
+        printf("B");
+    else if(sc<=80 && sc>70)
+        printf("C");
+    else if(sc<=70 && sc>60)
+        printf("D");
+    else if(sc<=60 && sc>50)
+        printf("E");
+    else if(sc<=50 && sc>=0)
+        printf("F");
+    else 
+        printf("Invalid Input");
+}
+
+q12. reverse
+
+#include<stdio.h>
+void main(){
+    int num,rev=0,g;
+    printf("Enter a number: ");
+    scanf("%d",&num);
+    while(num){
+        g=num%10;
+        num/=10;
+        rev=rev*10+g;
+    }
+    printf("%d",rev);
+}
+
+q11. sum of digits
+
+#include<stdio.h>
+void main(){
+    int sum=0,input,i=-1;
+    printf("Enter a number: ");
+    scanf("%d",&input);
+    int arr[20];
+    while(input){
+        i++;
+        arr[i]=input%10;
+        input/=10;
+    }
+    for(int j=i;j>=0;j--){
+        sum+=arr[j];
+    }
+    printf("Sum of digits: %d",sum);
+}
+
+q13. Armstrong
+
+#include<stdio.h>
+#include<math.h>
+void main(){
+    int num,i=-1,sum=0;
+    int arr[20];
+    printf("Enter a number: ");
+    scanf("%d",&num);
+    int temp=num;
+    while(temp){
+        i++;
+        arr[i]=temp%10;
+        temp/=10;
+    }
+    i++;
+    for(int j=0;j<i;j++){
+        sum+=pow(arr[j],i);
+    }
+    printf("Sum of the digits raised to the power of %d is: %d\n", i, sum);
+    if(num==sum)
+        printf("%d is an armstrong number",num);
+    else printf("%d is not an armstrong number",num);
+}
+
+q6. area and peri
+
+#include<stdio.h>
+void main(){
+    int l,b;
+    printf("Enter length and breadth of rectangle: ");
+    scanf("%d%d",&l,&b);
+    printf("Perimeter: %d\nArea: %d",2*(l+b),l*b);
+}

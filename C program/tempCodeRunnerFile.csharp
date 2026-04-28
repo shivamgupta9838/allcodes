@@ -1,0 +1,10 @@
+#include<stdio.h>
+
+int main()
+{   
+    #define NOTNOW
+    #ifdef NOTNOW
+        printf("okk");
+    #endif
+    return 0;
+}
